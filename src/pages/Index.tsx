@@ -45,7 +45,10 @@ const Index = () => {
       {/* Navbar */}
       <header className="dashboard-navbar">
         <span style={{ fontWeight: 600 }}>Karnataka Government Welfare Scheme Utilization Dashboard</span>
-        <span style={{ fontSize: "0.8rem", opacity: 0.8 }}>Last Updated: March 5, 2026</span>
+        <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
+          <span style={{ fontSize: "0.8rem", opacity: 0.8 }}>Last Updated: March 5, 2026</span>
+          <DarkModeToggle />
+        </div>
       </header>
 
       {/* Main */}
