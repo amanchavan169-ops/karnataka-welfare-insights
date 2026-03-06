@@ -33,7 +33,7 @@ const DistrictClusters = () => {
 
   return (
     <div>
-      <h4 className="mb-4" style={{ fontWeight: 700, color: "hsl(220,55%,15%)" }}>
+      <h4 className="mb-4" style={{ fontWeight: 700, color: "hsl(var(--foreground))" }}>
         K-Means Clustering of Karnataka Districts into 4 Groups
       </h4>
 
