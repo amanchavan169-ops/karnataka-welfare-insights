@@ -241,7 +241,7 @@
 .cluster-card {
   border-radius: var(--radius);
   padding: 1.25rem;
-  box-shadow: 0 1px 3px hsl(220 15% 80% / 0.4);
+  box-shadow: 0 1px 3px hsl(var(--shadow-color) / 0.4);
   border-top: 4px solid;
 }
 .cluster-red { border-top-color: hsl(var(--zone-red)); background: hsl(var(--zone-red-light)); }
