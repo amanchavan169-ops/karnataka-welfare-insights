@@ -195,7 +195,7 @@
   background: hsl(var(--card));
   border-radius: var(--radius);
   padding: 1.25rem;
-  box-shadow: 0 1px 3px hsl(220 15% 80% / 0.4);
+  box-shadow: 0 1px 3px hsl(var(--shadow-color) / 0.4);
 }
 
 /* Zone badges */
