@@ -6,6 +6,7 @@ import SchemeComparison from "@/components/SchemeComparison";
 import AssociationRules from "@/components/AssociationRules";
 import DistrictClusters from "@/components/DistrictClusters";
 import CoverageGapReport from "@/components/CoverageGapReport";
+import DarkModeToggle from "@/components/DarkModeToggle";
 
 const pages = [
   { id: "dashboard", label: "Dashboard", icon: LayoutDashboard },
