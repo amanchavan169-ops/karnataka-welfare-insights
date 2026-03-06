@@ -107,6 +107,9 @@ const DistrictMap = () => {
 
     setMap(m);
 
+    // Fix tile rendering when map container becomes visible
+    setTimeout(() => m.invalidateSize(), 100);
+
     return () => { m.remove(); };
   }, []);
 
