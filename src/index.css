@@ -43,6 +43,48 @@
     --zone-green-light: 145 60% 94%;
     --zone-yellow-light: 45 90% 92%;
     --zone-red-light: 0 72% 95%;
+    --chart-grid: 220 15% 92%;
+    --shadow-color: 220 15% 80%;
+  }
+
+  .dark {
+    --background: 220 25% 10%;
+    --foreground: 220 15% 90%;
+    --card: 220 25% 14%;
+    --card-foreground: 220 15% 90%;
+    --popover: 220 25% 14%;
+    --popover-foreground: 220 15% 90%;
+    --primary: 210 80% 55%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 220 20% 20%;
+    --secondary-foreground: 220 15% 85%;
+    --muted: 220 20% 18%;
+    --muted-foreground: 220 10% 60%;
+    --accent: 210 70% 45%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 20% 22%;
+    --input: 220 20% 22%;
+    --ring: 210 80% 55%;
+
+    --sidebar-bg: 220 30% 8%;
+    --sidebar-fg: 220 15% 75%;
+    --sidebar-hover: 220 30% 14%;
+    --sidebar-active: 210 70% 30%;
+    --navbar-bg: 220 30% 8%;
+    --stat-blue: 210 80% 60%;
+    --stat-green: 145 55% 50%;
+    --stat-orange: 30 80% 58%;
+    --stat-red: 0 68% 58%;
+    --zone-green: 145 55% 50%;
+    --zone-yellow: 45 85% 58%;
+    --zone-red: 0 68% 58%;
+    --zone-green-light: 145 40% 18%;
+    --zone-yellow-light: 45 40% 18%;
+    --zone-red-light: 0 40% 18%;
+    --chart-grid: 220 20% 22%;
+    --shadow-color: 220 30% 5%;
   }
 }
 
