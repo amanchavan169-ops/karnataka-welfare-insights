@@ -23,7 +23,7 @@ const SchemeComparison = () => {
 
   return (
     <div>
-      <h4 className="mb-4" style={{ fontWeight: 700, color: "hsl(220,55%,15%)" }}>Scheme Comparison</h4>
+      <h4 className="mb-4" style={{ fontWeight: 700, color: "hsl(var(--foreground))" }}>Scheme Comparison</h4>
 
       <div style={{ marginBottom: "1.5rem" }}>
         <label style={{ fontWeight: 600, marginRight: 8, fontSize: "0.9rem" }}>Select Scheme:</label>

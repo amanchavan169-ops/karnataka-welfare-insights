@@ -43,6 +43,48 @@
     --zone-green-light: 145 60% 94%;
     --zone-yellow-light: 45 90% 92%;
     --zone-red-light: 0 72% 95%;
+    --chart-grid: 220 15% 92%;
+    --shadow-color: 220 15% 80%;
+  }
+
+  .dark {
+    --background: 220 25% 10%;
+    --foreground: 220 15% 90%;
+    --card: 220 25% 14%;
+    --card-foreground: 220 15% 90%;
+    --popover: 220 25% 14%;
+    --popover-foreground: 220 15% 90%;
+    --primary: 210 80% 55%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 220 20% 20%;
+    --secondary-foreground: 220 15% 85%;
+    --muted: 220 20% 18%;
+    --muted-foreground: 220 10% 60%;
+    --accent: 210 70% 45%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 20% 22%;
+    --input: 220 20% 22%;
+    --ring: 210 80% 55%;
+
+    --sidebar-bg: 220 30% 8%;
+    --sidebar-fg: 220 15% 75%;
+    --sidebar-hover: 220 30% 14%;
+    --sidebar-active: 210 70% 30%;
+    --navbar-bg: 220 30% 8%;
+    --stat-blue: 210 80% 60%;
+    --stat-green: 145 55% 50%;
+    --stat-orange: 30 80% 58%;
+    --stat-red: 0 68% 58%;
+    --zone-green: 145 55% 50%;
+    --zone-yellow: 45 85% 58%;
+    --zone-red: 0 68% 58%;
+    --zone-green-light: 145 40% 18%;
+    --zone-yellow-light: 45 40% 18%;
+    --zone-red-light: 0 40% 18%;
+    --chart-grid: 220 20% 22%;
+    --shadow-color: 220 30% 5%;
   }
 }
 
@@ -53,6 +95,7 @@
   body {
     @apply bg-background text-foreground;
     font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    transition: background-color 0.3s, color 0.3s;
   }
 }
 
@@ -125,12 +168,12 @@
   border-radius: var(--radius);
   padding: 1.25rem;
   border-left: 4px solid;
-  box-shadow: 0 1px 3px hsl(220 15% 80% / 0.4);
+  box-shadow: 0 1px 3px hsl(var(--shadow-color) / 0.4);
   transition: transform 0.2s, box-shadow 0.2s;
 }
 .stat-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px hsl(220 15% 80% / 0.5);
+  box-shadow: 0 4px 12px hsl(var(--shadow-color) / 0.5);
 }
 .stat-card--blue { border-left-color: hsl(var(--stat-blue)); }
 .stat-card--green { border-left-color: hsl(var(--stat-green)); }
@@ -153,7 +196,7 @@
   background: hsl(var(--card));
   border-radius: var(--radius);
   padding: 1.25rem;
-  box-shadow: 0 1px 3px hsl(220 15% 80% / 0.4);
+  box-shadow: 0 1px 3px hsl(var(--shadow-color) / 0.4);
 }
 
 /* Zone badges */
@@ -171,7 +214,7 @@
   background: hsl(var(--card));
   border-radius: var(--radius);
   padding: 1.25rem;
-  box-shadow: 0 1px 3px hsl(220 15% 80% / 0.4);
+  box-shadow: 0 1px 3px hsl(var(--shadow-color) / 0.4);
   border: 1px solid hsl(var(--border));
 }
 
@@ -199,7 +242,7 @@
 .cluster-card {
   border-radius: var(--radius);
   padding: 1.25rem;
-  box-shadow: 0 1px 3px hsl(220 15% 80% / 0.4);
+  box-shadow: 0 1px 3px hsl(var(--shadow-color) / 0.4);
   border-top: 4px solid;
 }
 .cluster-red { border-top-color: hsl(var(--zone-red)); background: hsl(var(--zone-red-light)); }

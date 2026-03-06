@@ -14,7 +14,7 @@ const DashboardHome = () => {
 
   return (
     <div>
-      <h4 className="mb-4" style={{ fontWeight: 700, color: "hsl(220,55%,15%)" }}>Dashboard Overview</h4>
+      <h4 className="mb-4" style={{ fontWeight: 700, color: "hsl(var(--foreground))" }}>Dashboard Overview</h4>
 
       <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "1rem", marginBottom: "1.5rem" }}>
         <div className="stat-card stat-card--blue">

@@ -3,7 +3,7 @@ import { associationRules } from "@/data/dashboardData";
 const AssociationRules = () => {
   return (
     <div>
-      <h4 className="mb-4" style={{ fontWeight: 700, color: "hsl(220,55%,15%)" }}>
+      <h4 className="mb-4" style={{ fontWeight: 700, color: "hsl(var(--foreground))" }}>
         Scheme Co-Underutilization Patterns Found by Apriori Algorithm
       </h4>
 

@@ -115,7 +115,7 @@ const DistrictMap = () => {
 
   return (
     <div>
-      <h4 className="mb-4" style={{ fontWeight: 700, color: "hsl(220,55%,15%)" }}>District Map — Coverage Gap Scores</h4>
+      <h4 className="mb-4" style={{ fontWeight: 700, color: "hsl(var(--foreground))" }}>District Map — Coverage Gap Scores</h4>
       <div ref={mapRef} style={{ height: "calc(100vh - 180px)", borderRadius: "var(--radius)" }} />
     </div>
   );

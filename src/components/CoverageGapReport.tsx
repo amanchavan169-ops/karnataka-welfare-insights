@@ -29,7 +29,7 @@ const CoverageGapReport = () => {
   return (
     <div>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "1.5rem" }}>
-        <h4 style={{ fontWeight: 700, color: "hsl(220,55%,15%)", margin: 0 }}>
+        <h4 style={{ fontWeight: 700, color: "hsl(var(--foreground))", margin: 0 }}>
           District Coverage Gap Report — Priority Action Required
         </h4>
         <button style={{
