@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { BarElement, CategoryScale, LinearScale, PointElement, LineElement, Chart as ChartJS, Tooltip, Legend } from "chart.js";
 import { Bar, Line } from "react-chartjs-2";
-import { districts, schemes, trendData } from "@/data/dashboardData";
+import { districts, schemes, trendData, trendYears } from "@/data/dashboardData";
 
 ChartJS.register(BarElement, CategoryScale, LinearScale, PointElement, LineElement, Tooltip, Legend);
 
@@ -19,7 +19,7 @@ const SchemeComparison = () => {
     .filter(Boolean)
     .sort((a, b) => a!.pct - b!.pct) as { name: string; eligible: number; actual: number; pct: number }[];
 
-  const trend = trendData[selected] || [0, 0, 0, 0, 0, 0];
+  const trend = trendData[selected] || [];
 
   return (
     <div>
@@ -62,7 +62,7 @@ const SchemeComparison = () => {
           <h6 style={{ fontWeight: 600, marginBottom: "1rem" }}>Year-wise Beneficiary Trend — {selected}</h6>
           <Line
             data={{
-              labels: ["2019", "2020", "2021", "2022", "2023", "2024"],
+              labels: trendYears,
               datasets: [{
                 label: "Beneficiaries",
                 data: trend,

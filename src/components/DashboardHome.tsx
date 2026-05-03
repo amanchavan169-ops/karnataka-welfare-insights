@@ -1,6 +1,6 @@
 import { BarElement, CategoryScale, LinearScale, Chart as ChartJS, ArcElement, Tooltip, Legend } from "chart.js";
 import { Bar, Doughnut } from "react-chartjs-2";
-import { districts } from "@/data/dashboardData";
+import { districts, schemes } from "@/data/dashboardData";
 
 ChartJS.register(BarElement, CategoryScale, LinearScale, ArcElement, Tooltip, Legend);
 
@@ -11,6 +11,7 @@ const DashboardHome = () => {
   const greenCount = districts.filter(d => d.coverageGapScore >= 0.75).length;
   const yellowCount = districts.filter(d => d.coverageGapScore >= 0.5 && d.coverageGapScore < 0.75).length;
   const redCount = districts.filter(d => d.coverageGapScore < 0.5).length;
+  const avgCoverage = Math.round(districts.reduce((s, d) => s + d.overallUtilization, 0) / districts.length);
 
   return (
     <div>
@@ -18,19 +19,19 @@ const DashboardHome = () => {
 
       <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "1rem", marginBottom: "1.5rem" }}>
         <div className="stat-card stat-card--blue">
-          <div className="stat-card__value" style={{ color: "hsl(210,80%,55%)" }}>31</div>
+          <div className="stat-card__value" style={{ color: "hsl(210,80%,55%)" }}>{districts.length}</div>
           <div className="stat-card__label">Total Districts Analyzed</div>
         </div>
         <div className="stat-card stat-card--green">
-          <div className="stat-card__value" style={{ color: "hsl(145,60%,45%)" }}>10</div>
+          <div className="stat-card__value" style={{ color: "hsl(145,60%,45%)" }}>{schemes.length}</div>
           <div className="stat-card__label">Total Schemes Tracked</div>
         </div>
         <div className="stat-card stat-card--orange">
-          <div className="stat-card__value" style={{ color: "hsl(30,85%,55%)" }}>61%</div>
+          <div className="stat-card__value" style={{ color: "hsl(30,85%,55%)" }}>{avgCoverage}%</div>
           <div className="stat-card__label">Average State Coverage</div>
         </div>
         <div className="stat-card stat-card--red">
-          <div className="stat-card__value" style={{ color: "hsl(0,72%,55%)" }}>8</div>
+          <div className="stat-card__value" style={{ color: "hsl(0,72%,55%)" }}>{redCount}</div>
           <div className="stat-card__label">Districts in Red Zone</div>
         </div>
       </div>
