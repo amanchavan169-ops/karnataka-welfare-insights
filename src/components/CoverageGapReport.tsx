@@ -99,10 +99,12 @@ const CoverageGapReport = () => {
 
       <div className="summary-box">
         <p style={{ margin: "0 0 8px", fontSize: "1rem" }}>
-          <strong>📊 Total estimated unreached beneficiaries across Karnataka:</strong> 47.3 lakh people
+          <strong>📊 Total estimated unreached beneficiaries across Karnataka:</strong>{" "}
+          {((districts.reduce((s, d) => s + (d.eligibleBeneficiaries - d.actualBeneficiaries), 0)) / 100000).toFixed(1)} lakh people
         </p>
         <p style={{ margin: 0, fontSize: "1rem" }}>
-          <strong>🚨 Priority districts requiring immediate intervention:</strong> Kalaburagi, Yadgir, Raichur, Bidar, Koppal
+          <strong>🚨 Priority districts requiring immediate intervention:</strong>{" "}
+          {[...districts].sort((a, b) => a.coverageGapScore - b.coverageGapScore).slice(0, 5).map(d => d.name).join(", ")}
         </p>
       </div>
     </div>
