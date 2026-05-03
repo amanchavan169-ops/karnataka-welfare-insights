@@ -1,6 +1,6 @@
 import { BarElement, CategoryScale, LinearScale, Chart as ChartJS, ArcElement, Tooltip, Legend } from "chart.js";
 import { Bar, Doughnut } from "react-chartjs-2";
-import { districts } from "@/data/dashboardData";
+import { districts, schemes } from "@/data/dashboardData";
 
 ChartJS.register(BarElement, CategoryScale, LinearScale, ArcElement, Tooltip, Legend);
 
