@@ -19,7 +19,7 @@ const SchemeComparison = () => {
     .filter(Boolean)
     .sort((a, b) => a!.pct - b!.pct) as { name: string; eligible: number; actual: number; pct: number }[];
 
-  const trend = trendData[selected] || [0, 0, 0, 0, 0, 0];
+  const trend = trendData[selected] || [];
 
   return (
     <div>
