@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { BarElement, CategoryScale, LinearScale, PointElement, LineElement, Chart as ChartJS, Tooltip, Legend } from "chart.js";
 import { Bar, Line } from "react-chartjs-2";
-import { districts, schemes, trendData } from "@/data/dashboardData";
+import { districts, schemes, trendData, trendYears } from "@/data/dashboardData";
 
 ChartJS.register(BarElement, CategoryScale, LinearScale, PointElement, LineElement, Tooltip, Legend);
 
