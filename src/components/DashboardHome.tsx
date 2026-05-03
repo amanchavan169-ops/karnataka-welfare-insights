@@ -2,25 +2,9 @@ import { BarElement, CategoryScale, LinearScale, Chart as ChartJS, ArcElement, T
 import { Bar, Doughnut } from "react-chartjs-2";
 import { districts, schemes } from "@/data/dashboardData";
 
-// ✅ ADD THESE
-import { useEffect, useState } from "react";
-import { fetchData } from "../api";
-
 ChartJS.register(BarElement, CategoryScale, LinearScale, ArcElement, Tooltip, Legend);
 
 const DashboardHome = () => {
-
-  // ✅ ADD THIS (STEP 1.2)
-  const [data, setData] = useState([]);
-
-  useEffect(() => {
-    fetchData().then(res => {
-      console.log("DATA FROM BACKEND:", res);  // 👈 IMPORTANT
-      setData(res);
-    });
-  }, []);
-
-  // ❗ KEEP OLD CODE SAME (DO NOT CHANGE YET)
   const sorted = [...districts].sort((a, b) => b.overallUtilization - a.overallUtilization);
   const top10 = sorted.slice(0, 10).reverse();
 
@@ -98,3 +82,4 @@ const DashboardHome = () => {
 };
 
 export default DashboardHome;
+
