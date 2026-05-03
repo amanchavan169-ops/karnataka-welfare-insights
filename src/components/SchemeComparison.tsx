@@ -62,7 +62,7 @@ const SchemeComparison = () => {
           <h6 style={{ fontWeight: 600, marginBottom: "1rem" }}>Year-wise Beneficiary Trend — {selected}</h6>
           <Line
             data={{
-              labels: ["2019", "2020", "2021", "2022", "2023", "2024"],
+              labels: trendYears,
               datasets: [{
                 label: "Beneficiaries",
                 data: trend,
