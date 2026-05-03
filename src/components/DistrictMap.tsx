@@ -5,6 +5,7 @@ import { districts } from "@/data/dashboardData";
 // Simplified Karnataka district coordinates (centroids)
 const districtCoords: Record<string, [number, number]> = {
   "Bengaluru Urban": [12.97, 77.59],
+  "Bengaluru Rural": [13.22, 77.57],
   "Mysuru": [12.30, 76.65],
   "Shivamogga": [13.93, 75.57],
   "Dharwad": [15.46, 75.01],
@@ -24,6 +25,15 @@ const districtCoords: Record<string, [number, number]> = {
   "Raichur": [16.20, 77.36],
   "Kalaburagi": [17.33, 76.83],
   "Yadgir": [16.77, 77.14],
+  "Bagalkot": [16.18, 75.70],
+  "Chikkaballapur": [13.43, 77.73],
+  "Chikkamagaluru": [13.32, 75.77],
+  "Gadag": [15.43, 75.63],
+  "Haveri": [14.79, 75.40],
+  "Kodagu": [12.42, 75.74],
+  "Kolar": [13.13, 78.13],
+  "Ramanagara": [12.72, 77.28],
+  "Uttara Kannada": [14.80, 74.13],
 };
 
 const getColor = (score: number) => {
